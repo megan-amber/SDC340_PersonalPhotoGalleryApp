@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PA44_PersonalPhotoGallery</string>
+    <string name="txt_title">Megan Gerth - Photo Gallery</string>
+    <string name="txt_beetlejuice">Beetlejuice Glam Makeup</string>
+    <string name="txt_aries">Ethereal Ram Makeup - Aries Inspired</string>
+    <string name="txt_batwing">Halloween Batwing Eye Makeup</string>
+    <string name="txt_lover">Soft E-Girl Makeup</string>
+    <string name="txt_painter">Splatter Paint Makeup</string>
+    <string name="txt_redriding">Red Riding Hood Inspired Makeup</string>
+</resources>
